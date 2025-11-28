@@ -1,0 +1,7 @@
+# Ignore build artifacts
+main
+*.o
+*.out
+
+# Ignore VS Code settings
+.vscode/
